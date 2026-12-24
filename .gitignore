@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.log
+details_raw.jsonl
+.DS_Store
